@@ -2,7 +2,7 @@
 
 **[me2resh.com](https://www.me2resh.com/)** · [ApexYard](https://github.com/me2resh/apexyard) · [YouTube](https://www.youtube.com/@learnWithMe2resh) · London, UK · [![Follow](https://img.shields.io/github/followers/me2resh?label=Follow&style=social)](https://github.com/me2resh)
 
-Every change I ship, human-written or agent-written, goes through the same pipeline: a ticket, a branch, an independent review, and a merge gate that stays shut until a named human approves *that specific PR*. Twenty years building software in regulated industries (healthcare, life sciences, e-commerce) taught me why. Today I'm Director of Platform & Architecture at a regulated digital-health company operating across the UK and EU, where I lead Platform, Architecture, Security and IT.
+Every change I ship, human-written or agent-written, goes through the same pipeline: a ticket, a branch, an independent review, and a merge gate that stays shut until a named human approves *that specific PR*. Twenty years building software in regulated industries (healthcare, life sciences, e-commerce) taught me why. Today I run ApexScript Ltd: I build ApexYard, and I provide fractional engineering leadership and architecture, such as technology due diligence and readiness reviews, for teams shipping software with AI agents.
 
 What I publish here isn't advice about AI governance. It's the actual machinery I build my own software with, and the same rules I hold my teams to.
 
@@ -22,17 +22,25 @@ $ gh pr merge 787 --squash
 ✓ Merged. Issue auto-closed. Worktree cleaned.
 ```
 
-Not a mockup: that's [ApexYard](https://github.com/me2resh/apexyard) governing its own development. Every PR in the framework's history shipped through the framework's own gates.
+Not a mockup: that's [ApexYard](https://github.com/me2resh/apexyard) governing its own development. Every change to the framework today ships through the framework's own gates.
 
 ## The machinery
 
 **[ApexYard](https://github.com/me2resh/apexyard)**<br>
 [![Stars](https://img.shields.io/github/stars/me2resh/apexyard?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/apexyard) [![Forks](https://img.shields.io/github/forks/me2resh/apexyard?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/apexyard)<br>
-MIT, plain markdown and shell. SDLC-as-code for Claude Code: 60+ skills, 40 mechanical hooks, 20 roles across 6 departments. For founders who ship alone and companies standing up AI-enabled squads.
+MIT, plain markdown and shell. SDLC-as-code for Claude Code: 69 skills, 66 mechanical hooks, 20 roles across 6 departments. For founders who ship alone and companies standing up AI-enabled squads.
 
 **[Agent Decision Records](https://github.com/me2resh/agent-decision-record)**<br>
 [![Stars](https://img.shields.io/github/stars/me2resh/agent-decision-record?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/agent-decision-record) [![Forks](https://img.shields.io/github/forks/me2resh/agent-decision-record?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/agent-decision-record)<br>
 An open standard for documenting the technical decisions AI agents make: context, alternatives, and the human approval rationale. Extends ADR for the age of AI-assisted development. Ships with CI, a JSON schema, and changelog lockstep; adoptable without buying into ApexYard.
+
+**[ORBIT](https://github.com/me2resh/orbit-spec)** · [orbitspec.dev](https://orbitspec.dev)<br>
+[![Stars](https://img.shields.io/github/stars/me2resh/orbit-spec?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/orbit-spec) [![Forks](https://img.shields.io/github/forks/me2resh/orbit-spec?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/orbit-spec)<br>
+An open specification for software intent: a plan with outcomes and acceptance criteria, snapshots of the code, reconciliation of what is done, and bounded execution slices that each become one ticket.
+
+**[Agent SDLC](https://github.com/me2resh/agent-sdlc-site)** · [agentsdlc.ai](https://agentsdlc.ai)<br>
+[![Stars](https://img.shields.io/github/stars/me2resh/agent-sdlc-site?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/agent-sdlc-site) [![Forks](https://img.shields.io/github/forks/me2resh/agent-sdlc-site?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/agent-sdlc-site)<br>
+The home of the open standards for agentic software engineering: how AgDR, ORBIT and governed delivery fit together, with guides for adopters and implementers.
 
 **[localizer](https://github.com/me2resh/localizer)**. Chat with your own files (text, code, PDFs, images) on a local LLM via Ollama. Nothing leaves your machine.
 
