@@ -2,7 +2,7 @@
 
 **[me2resh.com](https://www.me2resh.com/)** · [ApexYard](https://github.com/me2resh/apexyard) · [YouTube](https://www.youtube.com/@learnWithMe2resh) · London, UK · [![Follow](https://img.shields.io/github/followers/me2resh?label=Follow&style=social)](https://github.com/me2resh)
 
-Every change I ship, human-written or agent-written, goes through the same pipeline: a ticket, a branch, an independent review, and a merge gate that stays shut until a named human approves *that specific PR*. Twenty years building software in regulated industries (healthcare, life sciences, e-commerce) taught me why. Today I run ApexScript Ltd: I build ApexYard, and I provide fractional engineering leadership and architecture, such as technology due diligence and readiness reviews, for teams shipping software with AI agents.
+Every change I ship, human-written or agent-written, goes through the same pipeline: a ticket, a branch, an independent review, and a merge gate that stays shut until a named human approves *that specific PR*. Twenty years building software in regulated industries (healthcare, life sciences, e-commerce) taught me why. Today I'm the founder of ApexScript Ltd: I build ApexYard, and I provide fractional engineering leadership and architecture, such as technology due diligence and readiness reviews, for teams shipping software with AI agents.
 
 What I publish here isn't advice about AI governance. It's the actual machinery I build my own software with, and the same rules I hold my teams to.
 
@@ -36,11 +36,11 @@ An open standard for documenting the technical decisions AI agents make: context
 
 **[ORBIT](https://github.com/me2resh/orbit-spec)** · [orbitspec.dev](https://orbitspec.dev)<br>
 [![Stars](https://img.shields.io/github/stars/me2resh/orbit-spec?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/orbit-spec) [![Forks](https://img.shields.io/github/forks/me2resh/orbit-spec?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/orbit-spec)<br>
-An open specification for software intent: a plan with outcomes and acceptance criteria, snapshots of the code, reconciliation of what is done, and bounded execution slices that each become one ticket.
+An open specification for durable software intent: a plan with outcomes and acceptance criteria, snapshots of the project, reconciliation of what is done, and bounded execution slices that any execution host can run.
 
 **[Agent SDLC](https://github.com/me2resh/agent-sdlc-site)** · [agentsdlc.ai](https://agentsdlc.ai)<br>
 [![Stars](https://img.shields.io/github/stars/me2resh/agent-sdlc-site?style=flat-square&logo=github&label=stars)](https://github.com/me2resh/agent-sdlc-site) [![Forks](https://img.shields.io/github/forks/me2resh/agent-sdlc-site?style=flat-square&logo=github&label=forks)](https://github.com/me2resh/agent-sdlc-site)<br>
-The home of the open standards for agentic software engineering: how AgDR, ORBIT and governed delivery fit together, with guides for adopters and implementers.
+The home of the open standards for agentic software engineering. It presents AgDR and ORBIT, which stay independent by design, and shows how they work together.
 
 **[localizer](https://github.com/me2resh/localizer)**. Chat with your own files (text, code, PDFs, images) on a local LLM via Ollama. Nothing leaves your machine.
 
